@@ -1,0 +1,20 @@
+# API key
+apikey
+
+# Screenshots
+latest_*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Compiled binary (rebuild with: swiftc -o ocr ocr.swift)
+ocr
+CLAUDE.md
+test*.png
+latest.png
